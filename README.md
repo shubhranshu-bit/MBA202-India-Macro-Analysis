@@ -37,6 +37,7 @@ data/MBA202_India_Macro_IB.xlsx   original input workbook
 Results/                       outputs from running the code
 MBA202_Figures_300dpi.zip      every figure page as a 300 DPI JPG (21 images)
 verification_log.txt           cell-by-cell check against the original outputs
+jmp/                           launcher scripts and outputs from running Q1–Q5 inside JMP 19
 tools/                         rebuild and verification helpers
 ```
 
@@ -53,3 +54,9 @@ The outputs in `Results/` were compared cell by cell with the original Q1–Q5 o
   of a set of outputs, if the workbook is ever missing.
 - Regression errors are conventional OLS. Treat estimates as descriptive associations.
 - Scenario assumptions are illustrative. Q5 holds out the final 12 observed IIP growth targets.
+
+## JMP
+
+Q1–Q5 were also run inside JMP Student Edition 19's built-in Python. Their outputs
+(`jmp/Results_JMP/`) are identical to the Python outputs: 34,821 cells, 0 mismatches.
+See [`jmp/README.md`](jmp/README.md).
